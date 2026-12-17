@@ -57,7 +57,7 @@ function Register({ onRegisterSuccess, onLoginClick }) {
       alert("Account created successfully!");
 
       if (onRegisterSuccess) {
-        onRegisterSuccess(data.user);
+        onRegisterSuccess();
       }
 
     } catch (error) {

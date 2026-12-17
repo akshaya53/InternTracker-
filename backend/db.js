@@ -1,18 +1,14 @@
-const mysql = require("mysql2");
+const mongoose = require("mongoose");
 
-const db = mysql.createConnection({
-    host: process.env.DB_HOST,
-    user: process.env.DB_USER,
-    password: process.env.DB_PASSWORD,
-    database: process.env.DB_NAME
-});
+const connectDB = async () => {
+    try {
+        await mongoose.connect(process.env.MONGODB_URI);
 
-db.connect((err) => {
-    if (err) {
-        console.log("MySQL connection failed:", err.message);
-    } else {
-        console.log("MySQL connected successfully!");
+        console.log("MongoDB Atlas connected successfully!");
+    } catch (error) {
+        console.error("MongoDB connection failed:", error.message);
+        process.exit(1);
     }
-});
+};
 
-module.exports = db;
+module.exports = connectDB;

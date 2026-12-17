@@ -42,6 +42,45 @@ The main objective is to make the job application process organized and easier f
 - Postman
 - Git and GitHub
 
+## AI Development Experience – Code0
+
+I used the Code0 VS Code extension during the development and review of InternTrack to understand the project architecture, inspect code quality, review API implementation, and identify potential improvements.
+
+### Code0 Activities
+
+**1. Project Architecture Analysis**
+- Used Code0 to understand the React frontend and Express backend structure.
+- Reviewed the communication between frontend and backend.
+- Independently verified the project files and API routes.
+
+**2. Backend API Review**
+- Used Code0 to review registration, login, and application management APIs.
+- Examined input validation and error-handling practices.
+- Verified the relevant API endpoints using Postman.
+
+**3. MongoDB Integration Review**
+- Used Code0 to examine MongoDB Atlas connectivity and Mongoose models.
+- Reviewed user and application data operations.
+- Independently checked database connectivity and application functionality.
+
+**4. React Frontend Review**
+- Used Code0 to analyze React components, forms, dashboard functionality, and API integration.
+- Reviewed state management and error handling.
+- Verified the frontend workflows through browser testing.
+
+**5. Testing and Debugging Review**
+- Used Code0 to identify missing test cases and possible edge cases.
+- Reviewed registration, login, application management, and profile update workflows.
+- Independently tested the major application features using the browser and Postman.
+
+### Independent Verification
+
+Code0 was used as a development assistance tool. I reviewed its suggestions, checked the relevant source code, and independently verified the application's functionality before accepting any changes.
+
+### Outcome
+
+Code0 helped me understand the project structure, review implementation quality, identify potential issues, and improve my debugging and testing approach.
+
 ## 4. Project Structure
 
 ```text
